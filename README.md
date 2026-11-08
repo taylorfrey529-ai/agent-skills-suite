@@ -17,9 +17,9 @@ A collection of eight agent skill specifications and shared operating materials.
 7. **Fractal Evolution**
 8. **World of StarCraft Orchestration**
 
-## Repository contents
+## Repository layout
 
-The certified release archive contains:
+The complete portable source package is under `agent_skills_suite/`:
 - Eight skill specifications (`SKILL.md`)
 - Shared operating contract and artifact templates
 - Per-skill certification records
@@ -32,9 +32,11 @@ The suite passed **32/32 scenario-based checks** (four per skill) in its design-
 
 This certification is limited to structural and scenario-based review. It does **not** claim live runtime execution, build validation, deployment validation, or external accreditation.
 
-## Release
+## Release files
 
-See `Agent_Skills_Suite_v1.0.0_CERTIFIED.zip` for the complete packaged release and `Agent_Skills_Certification_Report.md` for the standalone report.
+- `agent_skills_suite/MANIFEST.json` — suite inventory
+- `agent_skills_suite/CERTIFICATION/MASTER_CERTIFICATION_REPORT.md` — master report
+- `agent_skills_suite/CERTIFICATION/test-results.json` — scenario test summary
 
 ## License
 
