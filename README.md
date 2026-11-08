@@ -17,6 +17,18 @@ A collection of eight agent skill specifications and shared operating materials.
 7. **Fractal Evolution**
 8. **World of StarCraft Orchestration**
 
+## Solari cinematic integration
+
+This suite partners with [Solari Cinematic Skills](https://github.com/taylorfrey529-ai/solari-cinematic-skills) as its specialized cinematic production layer.
+
+- Integration contract: [INTEGRATION/SOLARI_INTEGRATION.md](INTEGRATION/SOLARI_INTEGRATION.md)
+- CCL/NFD define and coordinate narrative intent.
+- ACD-AI/MACS produce constrained director and specialist proposals.
+- Solari owns its canon, Golden Master identity lock, IP gate, shot-ladder grammar, storyboard QC, and export workflow.
+- LATTUS and Neural Audio Ecosystem provide optional state-continuity and audio-design handoffs.
+
+The Solari repository is public; this Agent Skills Suite repository is private. Access to the companion suite remains subject to GitHub permissions.
+
 ## Repository layout
 
 The complete portable source package is under `agent_skills_suite/`:
