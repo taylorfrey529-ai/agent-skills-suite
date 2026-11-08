@@ -1,0 +1,15 @@
+{
+  "suite": "Agent Skills Suite",
+  "version": "1.0.0",
+  "skills": [
+    "ccl-cinematic-cognition-layer",
+    "nfd-narrative-field-definition",
+    "acd-ai-autonomous-cinematic-director",
+    "macs-multi-agent-cinematic-swarm",
+    "lattus-deterministic-simulation",
+    "neural-audio-ecosystem",
+    "fractal-evolution",
+    "world-of-starcraft-orchestration"
+  ],
+  "status": "portable skill specifications; not installed or executed"
+}
